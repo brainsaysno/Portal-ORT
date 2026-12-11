@@ -155,11 +155,11 @@ Portal ORT propone ser una pagina complementaria a la [pagina de gestión](https
 
 ## Funcionalidades
 
-### [Inspeccionar materias](https://portalort.com/materias)
+### [Inspeccionar materias](https://portalort.nrusso.dev/materias)
 
 La pagina permite inspeccionar las materias de la universidad, filtrando por carrera y por un término de búsqueda.
 
-### [Ver previas de materias](https://portalort.com/materias)
+### [Ver previas de materias](https://portalort.nrusso.dev/materias)
 
 Desde esta página al seleccionar una materia se permite ver las previas y las siguientes (materias de las que esta es previa) de esta.
 
